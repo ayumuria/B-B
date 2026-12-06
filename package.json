@@ -1,0 +1,14 @@
+{
+  "name": "bb-game-vps",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "migrate": "node migrate.mjs"
+  },
+  "dependencies": {
+    "better-sqlite3": "11.8.1"
+  }
+}
